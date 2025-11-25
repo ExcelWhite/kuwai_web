@@ -1,0 +1,43 @@
+{
+  "name": "AITool",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Name of the AI tool"
+    },
+    "description": {
+      "type": "string",
+      "description": "Short description of what the tool does"
+    },
+    "visit_link": {
+      "type": "string",
+      "description": "URL to visit the tool"
+    },
+    "learning_link": {
+      "type": "string",
+      "description": "YouTube video link for learning"
+    },
+    "group_id": {
+      "type": "string",
+      "description": "ID of the group this tool belongs to"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL to the tool's image/logo"
+    },
+    "pricing": {
+      "type": "number",
+      "enum": [
+        0,
+        1,
+        2
+      ],
+      "description": "Pricing model: 0-free, 1-freemium, 2-paid"
+    }
+  },
+  "required": [
+    "name",
+    "description"
+  ]
+}
